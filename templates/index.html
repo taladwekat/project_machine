@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سَنَد | المتابعة الأكاديمية</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5fa;color:#191622;font:16px/1.65 Tahoma,Arial,sans-serif}
+header{background:white;border-bottom:1px solid #e8e5ef}
+nav,main{width:min(1140px,92%);margin:auto}
+nav,.intro,.line,.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{height:76px}nav strong{font-size:27px;display:flex;align-items:center;gap:12px}
+.logo{display:flex;align-items:end;gap:3px;padding:10px;background:#6a35d7;border-radius:13px;direction:ltr}
+.logo i{width:5px;background:white;height:10px;border-radius:3px}.logo i:nth-child(2){height:17px}.logo i:last-child{height:23px}
+nav span,small,p,summary{color:#665f75;font-size:14px}nav span{border-right:1px solid #ddd7e5;padding-right:16px;font-weight:400}
+.intro{margin:32px 0 23px}h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,35px);letter-spacing:-.8px}h2{font-size:20px}
+.layout{display:grid;grid-template-columns:1.65fr 1fr;gap:23px;align-items:start}
+form,article,aside{border-radius:22px;padding:26px;background:white;border:1px solid #e6e1ed}
+button,select,input{font:inherit;border:1px solid #dad5e5;border-radius:10px;background:white;color:inherit;padding:10px 13px}
+button,summary{cursor:pointer}button{font-size:14px;font-weight:bold;color:#5d2bb9}
+button:hover{background:#eee7ff}button:focus-visible,input:focus,select:focus{outline:3px solid #b899ff}
+input,select{width:100%;margin-top:6px;font-size:16px;height:46px}input{direction:ltr;text-align:center}
+label{font-size:14px;display:block} .weeks,.fields{display:grid;gap:12px;margin-top:17px}
+.weeks{grid-template-columns:repeat(6,1fr);text-align:center}.fields{grid-template-columns:1fr 1fr;gap:15px}
+hr{border:0;border-top:1px solid #eeeaf4;margin:23px 0}
+.actions{margin-top:22px}.primary{background:#6a35d7;color:white;flex:1;font-size:16px;border-color:#6a35d7}.primary:hover{background:#5221b6}
+aside{background:radial-gradient(ellipse at left top,#43257d,transparent 58%),#17141f;color:white;border:0}
+aside p,aside small{color:#ddd3f2}.bars{height:130px;display:flex;gap:12px;margin:22px 0 4px}
+.track{background:#ffffff14;flex:1;border-radius:8px;display:flex;align-items:end}
+.fill{width:100%;background:linear-gradient(#cbaaff,#8451fa);border-radius:8px;transition:height .3s}
+.axis{display:flex;gap:12px;font-size:13px;color:#ded3ef}.axis span{flex:1;text-align:center}
+article{margin-top:18px}article h2{color:#5f2ab9;margin:8px 0}
+.meter{height:10px;background:#eae4f5;border-radius:10px;position:relative;margin:20px 0 14px}
+.meter b{display:block;height:100%;background:#7538df;border-radius:10px}.meter i{position:absolute;top:-4px;height:18px;width:3px;background:black}
+details{margin:22px 0 45px}summary{font-weight:bold}details p{margin-top:8px;max-width:820px}
+.error{background:#fff2f3;color:#951647;padding:12px;margin:10px 0}input:disabled{background:#eeeaf4}
+@media(max-width:830px){.layout{grid-template-columns:1fr}.weeks{grid-template-columns:repeat(3,1fr)}form,aside,article{padding:18px}nav small{display:none}.fields{gap:10px}.intro{margin-top:18px}label{font-size:13px}}
+
+body{background:#f8f6ff;color:#22192e}
+nav{height:68px}
+.logo{background:#e8d9ff}
+.logo i{background:#6235a3}
+.intro{padding:26px 30px;margin-top:25px;background:linear-gradient(117deg,#fdfbff,#e9ddff);border:1px solid #e5d7fa;border-radius:24px}
+.intro button{background:#fff9ff;border-color:#dac6f4}
+form,article{box-shadow:0 12px 32px #3019520b;border-color:#ede4f9}
+h2{letter-spacing:-.2px}
+input,select{background:#faf7ff;border-color:#e6daf4}
+.primary{background:#d8bbff;border-color:#d8bbff;color:#302044}
+.primary:hover{background:#c9a7fb;color:#261537}
+aside{background:linear-gradient(150deg,#f2e9ff,#e5d5fb);color:#322145;border:1px solid #e2d2f8}
+aside p,aside small,.axis{color:#554066}
+.track{background:#faf6ff;border:1px solid #ffffffa6}
+.fill{background:linear-gradient(#bf9df1,#9162c9)}
+article{border-top:4px solid #d3b5f6}
+.meter b{background:#b58ae8}
+@media(max-width:640px){.intro{padding:18px}.intro button{font-size:12px;padding:8px 10px}}
+</style></head><body>
+<header><nav><strong><b class="logo"><i></i><i></i><i></i></b>سَنَد <span>المتابعة الأكاديمية</span></strong><small>نهاية الأسبوع السادس</small></nav></header>
+<main>
+<div class="intro"><div><h1>هل يحتاج الطالب إلى متابعة؟</h1><p>أدخلي بيانات أول ستة أسابيع، أو اختاري حالة للتجربة.</p></div>
+<div class="line"><button onclick="loadCase(0)">جرّبي نشاطًا منخفضًا</button><button onclick="loadCase(1)">جرّبي نشاطًا مرتفعًا</button></div></div>
+<div class="layout">
+<form method="post" action="/#result">
+<h2>الحضور الإلكتروني</h2><p>كم يومًا استخدم الطالب منصة المساق في كل أسبوع؟ من 0 إلى 7 أيام.</p>
+{% macro field(i) %}
+<label>{{fields[i]}}<input type="number" inputmode="numeric" min="{{1 if i==9 else 0}}" max="{{limits[i]}}" name="{{names[i]}}" value="{{values[i]}}" placeholder="{{'اختياري' if i==11 else '—'}}" {% if i!=11 %}required{% endif %}></label>
+{% endmacro %}
+<div class="weeks">{% for i in range(6) %}{{ field(i) }}{% endfor %}</div>
+<hr><h2>نشاط الطالب وبيانات المساق</h2>
+<p>احسبي النقرات والموارد خلال الأسابيع الستة. المورد هو صفحة أو ملف أو نشاط فُتح مرة على الأقل.</p>
+<div class="fields">{% for i in range(6,10) %}{{field(i)}}{% endfor %}
+<label>{{fields[10]}}<select name="submitted" required><option value="">اختاري الحالة</option>
+<option value="1" {{'selected' if values[10]=='1'}}>تم التسليم</option><option value="0" {{'selected' if values[10]=='0'}}>لم يُسلّم</option></select></label>{{field(11)}}</div>
+<p>اتركي العلامة فارغة إذا لم تُرصد بعد. سيستخدم النموذج وسيط علامات التدريب.</p>
+<div class="actions"><button class="primary">عرض التوصية</button><button type="button" onclick="location.href='/'">مسح</button></div>
+</form>
+<section><aside><div class="line"><h2>النشاط الأسبوعي</h2><small id="total"></small></div>
+<div class="bars">{% for i in range(6) %}<div class="track"><div class="fill"></div></div>{% endfor %}</div>
+<div class="axis">{% for i in range(1,7) %}<span>{{i}}</span>{% endfor %}</div><p>رقم الأسبوع</p></aside>
+<article id="result" aria-live="polite"><small>توصية المرشد الأكاديمي</small>
+<div id="answer">
+{% if error %}<p class="error">{{error}}</p>
+{% elif score is not none %}
+<h2>{{'يُنصح بتواصل مبكّر' if score>=threshold else 'متابعة اعتيادية'}}</h2>
+<p>{{'اسألي الطالب عن الصعوبات، واقترحي لقاءً قصيرًا لمراجعة الواجب.' if score>=threshold else 'استمرّي بالمتابعة المعتادة وراجعي التقدّم عند التقييم القادم.'}}</p>
+<div class="meter"><b style="width:{{score*100}}%"></b><i style="right:{{threshold*100}}%"></i></div>
+<div class="line"><strong>الدرجة {{'%.4f'|format(score)}}</strong><small>العتبة {{'%.4f'|format(threshold)}}</small></div>
+{% else %}<h2>بانتظار بيانات الطالب</h2><p>اضغطي على «عرض التوصية» بعد تعبئة الحقول.</p>{% endif %}
+</div><hr><p>الدرجة مؤشر غير مُعاير لخطر الرسوب أو الانسحاب. يراجع المرشد ظروف الطالب قبل أي قرار.</p></article>
+</section></div>
+<details><summary>كيف تُحسب التوصية؟ وما حدود استخدامها؟</summary>
+<p>تعلّم النموذج من تسجيلات مساق BBB في الجامعة المفتوحة البريطانية. عند بلوغ العتبة يُقترح التواصل. يقيس الحضور هنا نشاط المنصة، وقد يدرس الطالب خارجها. الوحدات الدراسية هي رصيد التسجيل وفق النظام البريطاني. المثالان افتراضيان للتجربة. يحتاج الاستخدام في جامعة أخرى إلى تقييم محلي.</p></details>
+</main>
+<script>
+const inputs=Array.from(document.querySelectorAll('input,select'));
+function refresh(){
+  const days=inputs.slice(0,6).map(el=>Math.min(7,Math.max(0,Number(el.value)||0)));
+  document.querySelectorAll('.fill').forEach((el,i)=>el.style.height=days[i]*100/7+'%');
+  document.getElementById('total').textContent=days.reduce((a,b)=>a+b,0)+' من 42 يومًا';
+  inputs[11].disabled=inputs[10].value==='0';
+  if(inputs[11].disabled)inputs[11].value='';
+}
+function changed(){
+  refresh();
+  document.getElementById('answer').textContent='اضغطي على «عرض التوصية» لتقييم البيانات الحالية.';
+}
+function loadCase(index){
+  const examples={{examples|tojson}};
+  inputs.forEach((el,i)=>el.value=examples[index][i]);
+  changed();
+}
+inputs.forEach(el=>el.addEventListener('input',changed));
+refresh();
+</script></body></html>

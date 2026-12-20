@@ -1,0 +1,23 @@
+SANAD | Individual contribution statement
+
+AI assistance: Codex prepared the data extract, implementation, training runs, evaluation,
+Arabic interface, initial documentation and technical report. The included Git history
+records those AI-assisted steps. The student selected the early-support topic and
+specified the purple, black and white interface.
+
+Student 1: Tala Dweikat (تالا دويكات)
+University ID: 12111966
+Verified contribution: Selected the topic and interface colors, ran the application
+on Windows, tested both demo profiles, and checked how changing submission status
+affected the recommendation.
+Assigned work: Verify form and chart behavior, document the three interface cases,
+and explain feature inputs, missing marks, and recommendations during the defense.
+
+Student 2: Dalal Abdullah (دلال عبدالله)
+University ID: 12112260
+Assigned work: Reproduce the model training, verify the evaluation tables, and run
+the KNN and threshold exercises. Explain the split by student, the model comparison,
+and false positives and false negatives during the defense.
+
+Joint work: Review the report, verify the final package, and rehearse each other's
+sections. Each student should record the assigned tasks they personally complete.

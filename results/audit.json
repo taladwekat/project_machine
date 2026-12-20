@@ -1,0 +1,40 @@
+{
+  "winner": "Forest",
+  "threshold": 0.312402032178348,
+  "seed": 42,
+  "splits": {
+    "train": [
+      3812,
+      1560
+    ],
+    "validation": [
+      1270,
+      520
+    ],
+    "test": [
+      1270,
+      520
+    ]
+  },
+  "repeated_vectors": 256,
+  "missing_train": 349,
+  "iqr_flags": 1472,
+  "click_quantiles": [
+    139.0,
+    1617.0,
+    5598.0
+  ],
+  "knn_agreement": 1.0,
+  "max_vote_difference": 0.0,
+  "default_test": {
+    "precision": 0.7255434782608695,
+    "recall": 0.5134615384615384,
+    "f1": 0.6013513513513513,
+    "auc": 0.7602,
+    "TN": 649,
+    "FP": 101,
+    "FN": 253,
+    "TP": 267,
+    "cost": 607
+  }
+}
